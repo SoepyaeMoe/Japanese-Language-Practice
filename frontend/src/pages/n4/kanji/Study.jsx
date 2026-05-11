@@ -1,9 +1,10 @@
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import n4kanji from "../../../data/n4/kanji";
 import { Link } from "react-router";
 
 const Study = () => {
     const [query, setQuery] = useState("");
+    const [showScrollTop, setShowScrollTop] = useState(false);
 
     const filteredKanji = useMemo(() => {
         const q = query.trim().toLowerCase();
@@ -20,6 +21,14 @@ const Study = () => {
             return false;
         });
     }, [query]);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setShowScrollTop(window.scrollY > 300);
+        };
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
 
     return (
         <>
@@ -108,6 +117,14 @@ const Study = () => {
                     </div>
                 </div>
             </div>
+            {showScrollTop && (
+                <button
+                    onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                    className="fixed bottom-4 right-4 bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full shadow-lg"
+                >
+                    ↑
+                </button>
+            )}
         </>
     );
 };
