@@ -1,9 +1,10 @@
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import n5kanji from "../../../data/n5/kanji";
 import { Link } from "react-router";
 
 const Study = () => {
     const [query, setQuery] = useState("");
+    const [showScrollTop, setShowScrollTop] = useState(false);
 
     const filteredKanji = useMemo(() => {
         const q = query.trim().toLowerCase();
@@ -20,6 +21,22 @@ const Study = () => {
             return false;
         });
     }, [query]);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            if (window.scrollY > 300) {
+                setShowScrollTop(true);
+            } else {
+                setShowScrollTop(false);
+            }
+        };
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
+    const scrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
 
     return (
         <>
@@ -108,6 +125,14 @@ const Study = () => {
                     </div>
                 </div>
             </div>
+            {showScrollTop && (
+                <button
+                    onClick={scrollToTop}
+                    className="fixed bottom-4 right-4 bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full shadow-lg"
+                >
+                    ↑
+                </button>
+            )}
         </>
     );
 };
