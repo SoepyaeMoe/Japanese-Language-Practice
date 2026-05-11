@@ -2488,6 +2488,471 @@ const n4KanjiDataList = [
             { "id": 2, "example": "旅 (たび) — journey" },
             { "id": 3, "example": "旅館 (りょかん) — Japanese inn" }
         ]
+    },
+    {
+        "id": 167,
+        "kanji": "料",
+        "meaning": "fee, material, ingredient",
+        "on": "リョウ",
+        "kun": "",
+        "sentence": "このレストランは料理が美味しいです。",
+        "reading": "このれすとらんはりょうりがおいしいです。",
+        "translation": "The food at this restaurant is delicious.",
+        "examples": [
+            {"id": 1, "example": "料理 (りょうり) — cooking, cuisine"},
+            {"id": 2, "example": "料金 (りょうきん) — fee, charge"},
+            {"id": 3, "example": "材料 (ざいりょう) — ingredients, materials"}
+        ]
+    },
+    {
+        "id": 168,
+        "kanji": "理",
+        "meaning": "reason, logic, arrangement",
+        "on": "リ",
+        "kun": "",
+        "sentence": "彼の言うことには理由がある。",
+        "reading": "かれのいうことにはりゆうがある。",
+        "translation": "What he says has a reason.",
+        "examples": [
+            {"id": 1, "example": "理由 (りゆう) — reason, cause"},
+            {"id": 2, "example": "理解 (りかい) — understanding, comprehension"},
+            {"id": 3, "example": "理学 (りがく) — science"}
+        ]
+    },
+    {
+        "id": 169,
+        "kanji": "着",
+        "meaning": "wear, arrive",
+        "on": "チャク",
+        "kun": "き.る、つ.く",
+        "sentence": "新しい服を着て、駅に着きました。",
+        "reading": "あたらしいふくをきて、えきにつきました。",
+        "translation": "I wore new clothes and arrived at the station.",
+        "examples": [
+            {"id": 1, "example": "着る (きる) — to wear"},
+            {"id": 2, "example": "着く (つく) — to arrive"},
+            {"id": 3, "example": "到着 (とうちゃく) — arrival"}
+        ]
+    },
+    {
+        "id": 170,
+        "kanji": "着",
+        "meaning": "wear, arrive (duplicate as requested)",
+        "on": "チャク",
+        "kun": "き.る、つ.く",
+        "sentence": "飛行機は午後三時に到着します。",
+        "reading": "ひこうきはごごさんじにとうちゃくします。",
+        "translation": "The airplane arrives at three in the afternoon.",
+        "examples": [
+            {"id": 1, "example": "到着 (とうちゃく) — arrival"},
+            {"id": 2, "example": "着物 (きもの) — kimono"},
+            {"id": 3, "example": "粘着 (ねんちゃく) — adhesion"}
+        ]
+    },
+    {
+        "id": 171,
+        "kanji": "発",
+        "meaning": "departure, emit, start",
+        "on": "ハツ",
+        "kun": "",
+        "sentence": "飛行機は午前九時に出発します。",
+        "reading": "ひこうきはごぜんくじにしゅっぱつします。",
+        "translation": "The airplane departs at nine in the morning.",
+        "examples": [
+            {"id": 1, "example": "出発 (しゅっぱつ) — departure"},
+            {"id": 2, "example": "発見 (はっけん) — discovery"},
+            {"id": 3, "example": "発音 (はつおん) — pronunciation"}
+        ]
+    },
+    {
+        "id": 172,
+        "kanji": "題",
+        "meaning": "topic, subject, title",
+        "on": "ダイ",
+        "kun": "",
+        "sentence": "この問題の答えがわかりません。",
+        "reading": "このもんだいのこたえがわかりません。",
+        "translation": "I don't know the answer to this problem.",
+        "examples": [
+            {"id": 1, "example": "問題 (もんだい) — problem, question"},
+            {"id": 2, "example": "題目 (だいもく) — title, subject"},
+            {"id": 3, "example": "課題 (かだい) — assignment, task"}
+        ]
+    },
+    {
+        "id": 173,
+        "kanji": "試",
+        "meaning": "test, try",
+        "on": "シ",
+        "kun": "こころ.みる",
+        "sentence": "新しいレシピを試してみました。",
+        "reading": "あたらしいれしぴをこころみてみました。",
+        "translation": "I tried a new recipe.",
+        "examples": [
+            {"id": 1, "example": "試験 (しけん) — examination, test"},
+            {"id": 2, "example": "試す (ためす) — to try, to test"},
+            {"id": 3, "example": "試合 (しあい) — match, game"}
+        ]
+    },
+    {
+        "id": 174,
+        "kanji": "験",
+        "meaning": "test, effect, verification",
+        "on": "ケン",
+        "kun": "",
+        "sentence": "実験の結果を確認しました。",
+        "reading": "じっけんのけっかをかくにんしました。",
+        "translation": "I confirmed the experiment results.",
+        "examples": [
+            {"id": 1, "example": "試験 (しけん) — exam, test"},
+            {"id": 2, "example": "経験 (けいけん) — experience"},
+            {"id": 3, "example": "実験 (じっけん) — experiment"}
+        ]
+    },
+    {
+        "id": 175,
+        "kanji": "質",
+        "meaning": "quality, substance, matter",
+        "on": "シツ",
+        "kun": "たち",
+        "sentence": "この製品の品質はとても良いです。",
+        "reading": "このせいひんのひんしつはとてもよいです。",
+        "translation": "The quality of this product is very good.",
+        "examples": [
+            {"id": 1, "example": "品質 (ひんしつ) — quality"},
+            {"id": 2, "example": "質問 (しつもん) — question"},
+            {"id": 3, "example": "質素 (しっそ) — simple, modest"}
+        ]
+    },
+    {
+        "id": 176,
+        "kanji": "研",
+        "meaning": "polish, study, sharpen",
+        "on": "ケン",
+        "kun": "と.ぐ",
+        "sentence": "毎日、日本語を研究しています。",
+        "reading": "まいにち、にほんごをけんきゅうしています。",
+        "translation": "I study Japanese every day.",
+        "examples": [
+            {"id": 1, "example": "研究 (けんきゅう) — research, study"},
+            {"id": 2, "example": "研修 (けんしゅう) — training"},
+            {"id": 3, "example": "研究所 (けんきゅうじょ) — research institute"}
+        ]
+    },
+    {
+        "id": 177,
+        "kanji": "究",
+        "meaning": "research, investigate",
+        "on": "キュウ",
+        "kun": "きわ.める",
+        "sentence": "彼は科学の研究をしています。",
+        "reading": "かれはかがくのけんきゅうをしています。",
+        "translation": "He is doing scientific research.",
+        "examples": [
+            {"id": 1, "example": "研究 (けんきゅう) — research"},
+            {"id": 2, "example": "究極 (きゅうきょく) — ultimate"},
+            {"id": 3, "example": "学究 (がっきゅう) — scholar"}
+        ]
+    },
+    {
+        "id": 178,
+        "kanji": "曜",
+        "meaning": "day of the week",
+        "on": "ヨウ",
+        "kun": "",
+        "sentence": "今日は何曜日ですか。",
+        "reading": "きょうはなんようびですか。",
+        "translation": "What day of the week is it today?",
+        "examples": [
+            {"id": 1, "example": "曜日 (ようび) — day of the week"},
+            {"id": 2, "example": "月曜日 (げつようび) — Monday"},
+            {"id": 3, "example": "日曜日 (にちようび) — Sunday"}
+        ]
+    },
+    {
+        "id": 179,
+        "kanji": "以",
+        "meaning": "since, compared with",
+        "on": "イ",
+        "kun": "もっ.て",
+        "sentence": "これ以降、気をつけます。",
+        "reading": "これいこう、きをつけます。",
+        "translation": "I will be careful from now on.",
+        "examples": [
+            {"id": 1, "example": "以上 (いじょう) — more than, above"},
+            {"id": 2, "example": "以下 (いか) — less than, below"},
+            {"id": 3, "example": "以前 (いぜん) — before"}
+        ]
+    },
+    {
+        "id": 180,
+        "kanji": "季",
+        "meaning": "season",
+        "on": "キ",
+        "kun": "",
+        "sentence": "四季の中で春が一番好きです。",
+        "reading": "しきのなかではるがいちばんすきです。",
+        "translation": "I like spring the best among the four seasons.",
+        "examples": [
+            {"id": 1, "example": "四季 (しき) — four seasons"},
+            {"id": 2, "example": "季節 (きせつ) — season"},
+            {"id": 3, "example": "季語 (きご) — seasonal word (in haiku)"}
+        ]
+    },
+    {
+        "id": 181,
+        "kanji": "節",
+        "meaning": "season, section, joint",
+        "on": "セツ",
+        "kun": "ふし",
+        "sentence": "この季節はとても過ごしやすいです。",
+        "reading": "このきせつはとてもすごしやすいです。",
+        "translation": "This season is very comfortable.",
+        "examples": [
+            {"id": 1, "example": "季節 (きせつ) — season"},
+            {"id": 2, "example": "誕生日 (たんじょうび) — birthday (uses 誕)"},
+            {"id": 3, "example": "節分 (せつぶん) — Setsubun (seasonal festival)"}
+        ]
+    },
+    {
+        "id": 182,
+        "kanji": "計",
+        "meaning": "measure, plan, calculate",
+        "on": "ケイ",
+        "kun": "はか.る",
+        "sentence": "時間を計ってください。",
+        "reading": "じかんをはかってください。",
+        "translation": "Please measure the time.",
+        "examples": [
+            {"id": 1, "example": "計画 (けいかく) — plan"},
+            {"id": 2, "example": "時計 (とけい) — clock, watch"},
+            {"id": 3, "example": "計算 (けいさん) — calculation"}
+        ]
+    },
+    {
+        "id": 183,
+        "kanji": "家",
+        "meaning": "house, home, expert",
+        "on": "カ、ケ",
+        "kun": "いえ、や",
+        "sentence": "家に帰って勉強します。",
+        "reading": "いえにかえってべんきょうします。",
+        "translation": "I go home and study.",
+        "examples": [
+            {"id": 1, "example": "家 (いえ) — house, home"},
+            {"id": 2, "example": "家族 (かぞく) — family"},
+            {"id": 3, "example": "専門家 (せんもんか) — specialist, expert"}
+        ]
+    },
+    {
+        "id": 184,
+        "kanji": "野",
+        "meaning": "field, plain, rustic",
+        "on": "ヤ",
+        "kun": "の",
+        "sentence": "野原でピクニックをしました。",
+        "reading": "のはらでぴくにっくをしました。",
+        "translation": "We had a picnic in the field.",
+        "examples": [
+            {"id": 1, "example": "野原 (のはら) — field, plain"},
+            {"id": 2, "example": "野菜 (やさい) — vegetable"},
+            {"id": 3, "example": "野生 (やせい) — wild nature"}
+        ]
+    },
+    {
+        "id": 185,
+        "kanji": "菜",
+        "meaning": "vegetable, greens",
+        "on": "サイ",
+        "kun": "な",
+        "sentence": "毎日野菜を食べています。",
+        "reading": "まいにちやさいをたべています。",
+        "translation": "I eat vegetables every day.",
+        "examples": [
+            {"id": 1, "example": "野菜 (やさい) — vegetable"},
+            {"id": 2, "example": "菜食 (さいしょく) — vegetarian diet"},
+            {"id": 3, "example": "菜の花 (なのはな) — rapeseed flower"}
+        ]
+    },
+    {
+        "id": 186,
+        "kanji": "代",
+        "meaning": "generation, substitute, era",
+        "on": "ダイ",
+        "kun": "か.わる",
+        "sentence": "代わりにこれを渡してください。",
+        "reading": "かわりにこれをわたしてください。",
+        "translation": "Please give this instead.",
+        "examples": [
+            {"id": 1, "example": "代わり (かわり) — substitute, instead"},
+            {"id": 2, "example": "世代 (せだい) — generation"},
+            {"id": 3, "example": "代表 (だいひょう) — representative"}
+        ]
+    },
+    {
+        "id": 187,
+        "kanji": "注",
+        "meaning": "pour, concentrate, note",
+        "on": "チュウ",
+        "kun": "そそ.ぐ",
+        "sentence": "注意して運転してください。",
+        "reading": "ちゅういしてうんてんしてください。",
+        "translation": "Please drive carefully.",
+        "examples": [
+            {"id": 1, "example": "注意 (ちゅうい) — attention, caution"},
+            {"id": 2, "example": "注文 (ちゅうもん) — order"},
+            {"id": 3, "example": "注入 (ちゅうにゅう) — injection"}
+        ]
+    },
+    {
+        "id": 188,
+        "kanji": "便",
+        "meaning": "convenience, letter, excrement",
+        "on": "ベン、ビン",
+        "kun": "たよ.り",
+        "sentence": "ここは交通が便利です。",
+        "reading": "ここはこうつうがべんりです。",
+        "translation": "This place has convenient transportation.",
+        "examples": [
+            {"id": 1, "example": "便利 (べんり) — convenient"},
+            {"id": 2, "example": "郵便局 (ゆうびんきょく) — post office"},
+            {"id": 3, "example": "便り (たより) — news, letter"}
+        ]
+    },
+    {
+        "id": 189,
+        "kanji": "利",
+        "meaning": "profit, benefit, advantage",
+        "on": "リ",
+        "kun": "き.く",
+        "sentence": "この道具はとても便利です。",
+        "reading": "このどうぐはとてもべんりです。",
+        "translation": "This tool is very convenient.",
+        "examples": [
+            {"id": 1, "example": "便利 (べんり) — convenient"},
+            {"id": 2, "example": "利用 (りよう) — use, utilization"},
+            {"id": 3, "example": "利益 (りえき) — profit, gain"}
+        ]
+    },
+    {
+        "id": 190,
+        "kanji": "場",
+        "meaning": "place, location",
+        "on": "ジョウ",
+        "kun": "ば",
+        "sentence": "駐車場はあそこです。",
+        "reading": "ちゅうしゃじょうはあそこです。",
+        "translation": "The parking lot is over there.",
+        "examples": [
+            {"id": 1, "example": "場所 (ばしょ) — place, location"},
+            {"id": 2, "example": "場合 (ばあい) — case, situation"},
+            {"id": 3, "example": "市場 (いちば) — market"}
+        ]
+    },
+    {
+        "id": 191,
+        "kanji": "館",
+        "meaning": "building, public facility",
+        "on": "カン",
+        "kun": "やかた",
+        "sentence": "図書館で勉強しています。",
+        "reading": "としょかんでべんきょうしています。",
+        "translation": "I'm studying at the library.",
+        "examples": [
+            {"id": 1, "example": "図書館 (としょかん) — library"},
+            {"id": 2, "example": "旅館 (りょかん) — Japanese inn"},
+            {"id": 3, "example": "博物館 (はくぶつかん) — museum"}
+        ]
+    },
+    {
+        "id": 192,
+        "kanji": "工",
+        "meaning": "craft, construction",
+        "on": "コウ",
+        "kun": "",
+        "sentence": "この製品は工場で作られました。",
+        "reading": "このせいひんはこうじょうでつくられました。",
+        "translation": "This product was made in a factory.",
+        "examples": [
+            {"id": 1, "example": "工場 (こうじょう) — factory"},
+            {"id": 2, "example": "工業 (こうぎょう) — industry"},
+            {"id": 3, "example": "工夫 (くふう) — device, ingenuity"}
+        ]
+    },
+    {
+        "id": 193,
+        "kanji": "意",
+        "meaning": "idea, mind, meaning",
+        "on": "イ",
+        "kun": "",
+        "sentence": "この言葉の意味を教えてください。",
+        "reading": "このことばのいみをおしえてください。",
+        "translation": "Please tell me the meaning of this word.",
+        "examples": [
+            {"id": 1, "example": "意味 (いみ) — meaning"},
+            {"id": 2, "example": "意見 (いけん) — opinion"},
+            {"id": 3, "example": "用意 (ようい) — preparation"}
+        ]
+    },
+    {
+        "id": 194,
+        "kanji": "転",
+        "meaning": "revolve, turn, change",
+        "on": "テン",
+        "kun": "ころ.がる",
+        "sentence": "転職しようと考えています。",
+        "reading": "てんしょくしようとかんがえています。",
+        "translation": "I'm thinking of changing jobs.",
+        "examples": [
+            {"id": 1, "example": "転ぶ (ころぶ) — to fall down"},
+            {"id": 2, "example": "転職 (てんしょく) — job change"},
+            {"id": 3, "example": "回転 (かいてん) — rotation"}
+        ]
+    },
+    {
+        "id": 195,
+        "kanji": "交",
+        "meaning": "mix, intersect, exchange",
+        "on": "コウ",
+        "kun": "ま.じわる",
+        "sentence": "交差点を渡ってください。",
+        "reading": "こうさてんをわたってください。",
+        "translation": "Please cross the intersection.",
+        "examples": [
+            {"id": 1, "example": "交差点 (こうさてん) — intersection"},
+            {"id": 2, "example": "交通 (こうつう) — traffic, transportation"},
+            {"id": 3, "example": "交換 (こうかん) — exchange"}
+        ]
+    },
+    {
+        "id": 196,
+        "kanji": "府",
+        "meaning": "prefecture, government office",
+        "on": "フ",
+        "kun": "",
+        "sentence": "大阪府に住んでいます。",
+        "reading": "おおさかふにすんでいます。",
+        "translation": "I live in Osaka Prefecture.",
+        "examples": [
+            {"id": 1, "example": "都道府県 (とどうふけん) — prefectures of Japan"},
+            {"id": 2, "example": "政府 (せいふ) — government"},
+            {"id": 3, "example": "府中 (ふちゅう) — Fuchu (city name)"}
+        ]
+    },
+    {
+        "id": 197,
+        "kanji": "族",
+        "meaning": "tribe, family, group",
+        "on": "ゾク",
+        "kun": "",
+        "sentence": "私の家族は四人です。",
+        "reading": "わたしのかぞくはよにんです。",
+        "translation": "My family has four people.",
+        "examples": [
+            {"id": 1, "example": "家族 (かぞく) — family"},
+            {"id": 2, "example": "民族 (みんぞく) — ethnic group"},
+            {"id": 3, "example": "氏族 (しぞく) — clan"}
+        ]
     }
 ];
 
